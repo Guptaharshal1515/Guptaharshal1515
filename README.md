@@ -19,7 +19,7 @@
 
 ## `whoami`
 
-I'm **Harshal Gupta**, a B.Tech Computer Science student specializing in **Cyber Security, Artificial Intelligence, and IT** at **Rashtriya Raksha University**.
+I'm **Harshal Gupta**, a Second Year B.Tech Computer Science student specializing in **Cyber Security, Artificial Intelligence, and IT** at **Rashtriya Raksha University**.
 
 I enjoy exploring how digital systems work, testing security in authorized environments, and using automation to turn technical information into useful insights. My interests span **cybersecurity, blockchain and Web3, AI, and financial technology (FinTech)**.
 
